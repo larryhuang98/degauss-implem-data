@@ -1,0 +1,27 @@
+[
+ {
+  "file": "benzene_density_control.tar.gz",
+  "bytes": 26287103,
+  "sha256": "80c11b67b74c129fbad0f236ee44563edda82d3261d79218a37035a0150aefd9"
+ },
+ {
+  "file": "gpu_decharged_benzene.tar.xz",
+  "bytes": 13457268,
+  "sha256": "a66d466b479f49378d2010ea101a902a2ecbaceb001e5dc106bc95b790c4b1b2"
+ },
+ {
+  "file": "hydration_common_volume.tar.xz",
+  "bytes": 57612560,
+  "sha256": "9002d73fc78c0490e4789b94a9945a58fd6eb29fd3baeca798a543bcd9e36b6d"
+ },
+ {
+  "file": "ibuprofen_common_volume.tar.xz",
+  "bytes": 31280460,
+  "sha256": "1340f7739a73d7d56e786850f8a18896154a19e37ea1ebcd707ca5dbe66da1d7"
+ },
+ {
+  "file": "numerical_controls.tar.xz",
+  "bytes": 3917112,
+  "sha256": "5cb25a069723eb5a59c50702a80d11e23b2bd219b153767e88329c5dbd3bba1b"
+ }
+]

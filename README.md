@@ -4,6 +4,10 @@ Supporting data for **DEGAUSS in AMBER: GPU Molecular Dynamics and Alchemical Fr
 
 This repository contains simulation inputs and parameters, numerical samples underlying the reported results, and scripts for reanalysis. The datasets cover molecular-dynamics validation, GPU timing, alchemical energy evaluation, hydration free energies, and liquid thermodynamic properties.
 
+## Revised manuscript (November 2026)
+
+Data for the calculations added or repeated in the revised manuscript are in [`revision_20261125/`](revision_20261125/README.md): the hydration free energies of methanol, ethanol and benzene and the van der Waals decoupling of ibuprofen at a common volume, the GPU comparison of direct scaling with GTI for decharged benzene, and additional numerical controls. The AMBER `hydration_*` datasets and `neutral_paths` described below belong to the originally submitted manuscript.
+
 ## Reproduce the analyses
 
 Use Python 3.12 and the package versions in `requirements-analysis.txt`:
